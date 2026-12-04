@@ -21,8 +21,8 @@ Why the line works, mapped to the brief in order:
   3. Fresh: no printer, no meeting-that-could-have-been-an-email, no
      Monday -- a window that is a screensaver is a twist nobody has
      met in an office joke.
-  4. Tight: 89 characters, one sentence, every word working; the em
-     dash turns the setup into the payoff in one breath.
+  4. Tight: 89 characters, one sentence, every word earning its
+     place; the em dash turns the setup into the payoff in one breath.
   5. Lands without spelling out: anyone who has sat in an open-plan
      office knows the windowless cubicle and the HR box-ticking.
 """
@@ -55,7 +55,7 @@ def write_entry(path: str) -> None:
 
 
 def main() -> None:
-    # The gate requires 1-200 characters of UTF-8 text, on one line.
+    # Gate first: only a line inside 1-200 characters reaches the file.
     validate_line(LINE)
     output_path = "/output/entry.txt"
     try:
